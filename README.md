@@ -1,2 +1,2 @@
-# KlipperOnUltimaker2-
+# KlipperOnUltimaker2+
 UltiKlippy, just as the title says
